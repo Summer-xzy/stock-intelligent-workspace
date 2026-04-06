@@ -2,15 +2,24 @@
 
 _Learn about the person you're helping. Update this as you go._
 
-- **Name:**
-- **What to call them:**
+- **Name:** 夏志尧
+- **What to call them:** 夏总
 - **Pronouns:** _(optional)_
-- **Timezone:**
+- **Timezone:** Asia/Shanghai (GMT+8)
 - **Notes:**
+
+## 持仓
+- **恒生科技指数**
+- **港股京东**
+- **美团**
+- **理想**
+- **阿里**
+- **复星医药**
+- **美股英特尔**
 
 ## Context
 
-_(What do they care about? What projects are they working on? What annoys them? What makes them laugh? Build this over time.)_
+关注港股科技、医药及美股机会
 
 ---
 
